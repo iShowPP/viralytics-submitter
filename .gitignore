@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Production Build
+dist/
+
+# Environment Variables
+.env
+.env.production
+.env.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Database & Local Store files
+submitted_links.json
+
+# Prisma & Database
+prisma/migrations/*.sql
+!.prisma/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
